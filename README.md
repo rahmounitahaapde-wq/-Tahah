@@ -1,1 +1,2 @@
 # -Tahah
+Mentalité d'entrepreneur 
